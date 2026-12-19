@@ -7,14 +7,18 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    ast (2.4.2)
+    ast (2.4.3)
+    base64 (0.3.0)
     diff-lcs (1.5.0)
     json (2.6.2)
+    ostruct (0.6.3)
     parallel (1.22.1)
-    parser (3.1.2.1)
+    parser (3.3.14.0)
       ast (~> 2.4.1)
+      racc
+    racc (1.8.1)
     rainbow (3.1.1)
-    rake (13.0.6)
+    rake (13.4.2)
     regexp_parser (2.5.0)
     rexml (3.2.5)
     rspec (3.11.0)
@@ -46,9 +50,12 @@ GEM
     unicode-display_width (2.2.0)
 
 PLATFORMS
+  ruby
   x86_64-darwin-21
 
 DEPENDENCIES
+  base64
+  ostruct
   rake (~> 13.0)
   rspec (~> 3.0)
   rubocop (~> 1.21)
